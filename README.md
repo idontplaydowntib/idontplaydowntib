@@ -4,14 +4,14 @@
 
 ### hey, I'm Zyn
 
-I build **VexHub**, a clean script hub for Roblox with a monochrome UI that runs on PC, iPad and phones.
+I build **VexHub**, a monochrome cross-device Roblox script hub running on PC, iPad, and Mobile — one universal loader, **8 dedicated game modules live**.
 
 | | |
 |---|---|
-| **Now shipping** | [VexHub for Blox Fruits](https://github.com/idontplaydowntib/VexHub): PvP suite, server hop, macros |
+| **Now shipping** | [VexHub](https://github.com/idontplaydowntib/VexHub) — 8 games live (`Blox Fruits`, `She Is Listening`, `Towers of Fortune`, `Bridge Battles!`, `Kit PVP FFA`, `99 Nights in the Forest`, `RIVALS`, `Criminal Simulator`) |
 | **Site** | [getvex.xyz](https://getvex.xyz) |
 | **Community** | [Discord](https://getvex.xyz/discord) |
-| **Working on** | More games, faster patching, better mobile controls |
+| **Working on** | Universal fallback module, per-game showcase pages, faster patching |
 
 <p>
   <a href="https://getvex.xyz"><img src="https://img.shields.io/badge/getvex.xyz-FAFAFA?style=for-the-badge&labelColor=050507" alt="getvex.xyz"></a>
