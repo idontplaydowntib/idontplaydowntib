@@ -8,10 +8,10 @@ I build **VexHub**, a monochrome cross-device Roblox script hub running on PC, i
 
 | | |
 |---|---|
-| **Now shipping** | [VexHub](https://github.com/idontplaydowntib/VexHub) — 8 games + Universal Suite live (`Universal Fallback`, `Blox Fruits`, `She Is Listening`, `Towers of Fortune`, `Bridge Battles!`, `Kit PVP FFA`, `99 Nights in the Forest`, `RIVALS`, `Criminal Simulator`) |
-| **Site** | [getvex.xyz](https://getvex.xyz) |
+| **Now shipping** | [VexHub](https://github.com/idontplaydowntib/VexHub) — 8 games + Universal Suite live (`Universal Fallback`, `Blox Fruits v2.2`, `She Is Listening v1.1.0`, `Towers of Fortune v2.3.0`, `Bridge Battles!`, `Kit PVP FFA`, `99 Nights in the Forest`, `RIVALS`, `Criminal Simulator`) |
+| **Site & Pages** | [getvex.xyz](https://getvex.xyz) · [Changelog](https://getvex.xyz/changelog) |
 | **Community** | [Discord](https://getvex.xyz/discord) |
-| **Working on** | Per-game showcase pages, faster patching, new dedicated modules |
+| **Working on** | Faster patching, deeper PvP/QA tooling, new dedicated game modules |
 
 <p>
   <a href="https://getvex.xyz"><img src="https://img.shields.io/badge/getvex.xyz-FAFAFA?style=for-the-badge&labelColor=050507" alt="getvex.xyz"></a>
