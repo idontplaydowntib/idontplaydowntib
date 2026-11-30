@@ -4,11 +4,11 @@
 
 ### hey, I'm Zyn
 
-I build **VexHub**, a monochrome cross-device Roblox script hub running on PC, iPad, and Mobile — one universal loader, **8 dedicated game modules + Universal Suite live**.
+I build **VexHub**, a monochrome cross-device Roblox script hub running on PC, iPad, and Mobile — one universal loader, **9 dedicated game modules + Universal Suite live**.
 
 | | |
 |---|---|
-| **Now shipping** | [VexHub](https://github.com/idontplaydowntib/VexHub) — 8 games + Universal Suite live (`Universal Fallback`, `Blox Fruits v2.2`, `She Is Listening v1.1.0`, `Towers of Fortune v2.3.0`, `Bridge Battles!`, `Kit PVP FFA`, `99 Nights in the Forest`, `RIVALS`, `Criminal Simulator`) |
+| **Now shipping** | [VexHub](https://github.com/idontplaydowntib/VexHub) — 9 games + Universal Suite live (`Universal Fallback`, `Blox Fruits v2.2`, `She Is Listening v1.1.0`, `Towers of Fortune v2.3.0`, `Bridge Battles!`, `Kit PVP FFA`, `99 Nights in the Forest`, `RIVALS`, `Criminal Simulator`, `Blue Lock Farm v1.0.0`) |
 | **Site & Pages** | [getvex.xyz](https://getvex.xyz) · [Changelog](https://getvex.xyz/changelog) |
 | **Community** | [Discord](https://getvex.xyz/discord) |
 | **Working on** | Faster patching, deeper PvP/QA tooling, new dedicated game modules |
